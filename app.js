@@ -122,3 +122,34 @@ window.onbeforeprint=()=>{oldTitle=document.title;document.title='Invoice-'+($('
 window.onafterprint=()=>{document.title=oldTitle};
 
 rows();render();
+
+// ---- Trade picker: lets visitors choose their own trade ----
+(function(){
+  const T={
+    general:[''],
+    electrician:['Labour (hours)','Materials (cable, fittings)','Testing and certification'],
+    plumber:['Call-out fee','Labour (hours)','Parts and materials'],
+    builder:['Labour (days)','Materials','Skip hire / waste removal'],
+    painter:['Labour (days)','Paint and materials','Preparation / sanding'],
+    cleaner:['Cleaning (hours)','Cleaning supplies','Deep clean (one-off)'],
+    gardener:['Gardening work (hours)','Plants and materials','Waste removal'],
+    photographer:['Photography session','Editing and retouching','Travel expenses'],
+    freelancer:['Project work / hours','Expenses','Revision round'],
+    tutor:['Lessons (hours)','Teaching materials','Travel']
+  };
+  const names={general:'General / other',electrician:'Electrician',plumber:'Plumber',builder:'Builder',painter:'Painter & decorator',cleaner:'Cleaner',gardener:'Gardener',photographer:'Photographer',freelancer:'Freelancer (design, writing, IT)',tutor:'Tutor'};
+  const opts=Object.keys(T).map(k=>'<option value="'+k+'">'+names[k]+'</option>').join('');
+  $('form').insertAdjacentHTML('afterbegin','<div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:10px;padding:10px 12px;margin-bottom:6px"><label for="trade" style="margin-top:0;color:#0b5a54;font-weight:600">What do you do? Starter items will change to suit you.</label><select id="trade">'+opts+'</select></div>');
+  const m=location.pathname.match(/(electrician|plumber|freelancer)/);
+  if(m)$('trade').value=m[1];
+  let prev=$('trade').value;
+  $('trade').addEventListener('change',()=>{
+    if(items.some(it=>it.p>0)&&!confirm('Replace your current items with starter items for this trade?')){
+      $('trade').value=prev;return;
+    }
+    prev=$('trade').value;
+    items=T[prev].map(d=>({d:d,q:1,p:0}));
+    if(!$('notes').value)$('notes').value='Payment due within 14 days. Bank transfer to: Account name / Sort code / Account number';
+    rows();render();
+  });
+})();
