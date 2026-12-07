@@ -5,64 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>InvoiceBay – Free Invoice Generator for UK Freelancers and Tradespeople</title>
 <meta name="description" content="Create a professional invoice in under a minute and download it as a PDF. Free, no sign-up, with automatic VAT. Made for UK freelancers and tradespeople.">
-<style>
-:root{--brand:#0f766e;--brand-d:#0b5a54;--ink:#1f2937;--mute:#6b7280;--line:#e5e7eb;--bg:#f3f6f6}
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.45}
-.top{background:#fff;border-bottom:1px solid var(--line);padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:1.3rem;color:var(--brand);letter-spacing:-.02em}
-.logo span{color:var(--ink)}
-.top small{color:var(--mute)}
-.hero{max-width:1200px;margin:22px auto 6px;padding:0 20px}
-.hero h1{margin:0 0 4px;font-size:1.6rem;letter-spacing:-.02em}
-.hero p{margin:0;color:var(--mute)}
-.wrap{max-width:1200px;margin:16px auto 40px;padding:0 20px;display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:22px;align-items:start}
-.form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
-.form h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--brand);margin:18px 0 8px}
-.form h2:first-child{margin-top:0}
-label{display:block;font-size:.8rem;color:var(--mute);margin:8px 0 3px}
-input,textarea,select{width:100%;padding:8px 10px;border:1px solid #d1d5db;border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
-input:focus,textarea:focus,select:focus{outline:2px solid var(--brand);outline-offset:-1px}
-textarea{resize:vertical;min-height:58px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.row{display:grid;grid-template-columns:1fr 62px 84px 32px;gap:6px;margin-bottom:6px}
-.row button{border:1px solid #d1d5db;background:#fff;border-radius:8px;cursor:pointer;font-size:1.1rem;color:var(--mute)}
-.row button:hover{color:#b91c1c;border-color:#b91c1c}
-.heads{display:grid;grid-template-columns:1fr 62px 84px 32px;gap:6px;font-size:.75rem;color:var(--mute)}
-.btn{display:inline-block;border:0;border-radius:8px;padding:10px 14px;font:inherit;font-weight:600;cursor:pointer}
-.btn.ghost{background:#ecfdf5;color:var(--brand);margin-top:4px}
-.btn.main{background:var(--brand);color:#fff;width:100%;margin-top:18px;font-size:1.05rem;padding:13px}
-.btn.main:hover{background:var(--brand-d)}
-.hint{font-size:.78rem;color:var(--mute);margin-top:8px}
-.paper{background:#fff;width:100%;max-width:794px;min-height:600px;margin:0 auto;padding:44px 46px;border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.07);font-size:.9rem}
-.p-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:26px}
-.p-head img{max-height:64px;max-width:180px;object-fit:contain}
-.p-head h3{margin:0;font-size:2rem;letter-spacing:.08em;color:var(--brand)}
-.meta{text-align:right;font-size:.85rem;color:var(--mute)}
-.meta b{color:var(--ink)}
-.parties{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:26px}
-.parties h4{margin:0 0 4px;font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--mute)}
-table{width:100%;border-collapse:collapse;margin-bottom:14px}
-th{background:var(--brand);color:#fff;font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;text-align:left;padding:8px 10px}
-td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th.r,td.r{text-align:right;white-space:nowrap}
-.totals{margin-left:auto;width:260px}
-.totals div{display:flex;justify-content:space-between;padding:5px 10px}
-.totals .grand{background:#ecfdf5;color:var(--brand-d);font-weight:800;font-size:1.1rem;border-radius:6px;margin-top:4px;padding:9px 10px}
-.notes{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem;color:#374151}
-.notes h4{margin:0 0 4px;font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--mute)}
-footer{max-width:1200px;margin:0 auto 30px;padding:0 20px;color:var(--mute);font-size:.8rem}
-@media(max-width:860px){.wrap{grid-template-columns:1fr}.paper{padding:26px 20px}}
-@media print{
-  @page{size:A4;margin:12mm}
-  body{background:#fff}
-  .top,.hero,.form,footer{display:none!important}
-  .wrap{display:block;margin:0;padding:0;max-width:none}
-  .paper{border:0;box-shadow:none;padding:0;max-width:none;min-height:0}
-  th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .totals .grand{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-}
-</style>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
@@ -73,7 +16,7 @@ footer{max-width:1200px;margin:0 auto 30px;padding:0 20px;color:var(--mute);font
 
 <div class="hero">
   <h1>Free Invoice Generator for UK Freelancers &amp; Tradespeople</h1>
-  <p>Fill in the form, check the live preview, then download your invoice as a PDF.</p>
+  <p>Fill in the form, check the live preview, then download your invoice as a PDF. Works in £, € and $.</p>
 </div>
 
 <div class="wrap">
@@ -86,7 +29,7 @@ footer{max-width:1200px;margin:0 auto 30px;padding:0 20px;color:var(--mute);font
     <label for="fromContact">Email / phone</label>
     <input id="fromContact">
     <div class="two">
-      <div><label for="vatNo">VAT number (optional)</label><input id="vatNo"></div>
+      <div><label for="vatNo">VAT / tax number (optional)</label><input id="vatNo"></div>
       <div><label for="logo">Logo (optional)</label><input id="logo" type="file" accept="image/*"></div>
     </div>
 
@@ -97,17 +40,20 @@ footer{max-width:1200px;margin:0 auto 30px;padding:0 20px;color:var(--mute);font
     <textarea id="toAddr"></textarea>
 
     <h2>Invoice details</h2>
+    <label for="currency">Currency</label>
+    <select id="currency"><option value="GBP">£ British pound (GBP)</option><option value="EUR">€ Euro (EUR)</option><option value="USD">$ US dollar (USD)</option></select>
     <div class="two">
       <div><label for="invNo">Invoice number</label><input id="invNo" value="INV-001"></div>
-      <div><label for="vatRate">VAT</label>
-        <select id="vatRate"><option value="0">No VAT (0%)</option><option value="5">Reduced rate (5%)</option><option value="20">Standard rate (20%)</option></select>
+      <div><label for="vatRate">Tax / VAT rate</label>
+        <select id="vatRate"><option value="0">No tax (0%)</option><option value="5">Reduced rate (5%)</option><option value="20">Standard rate (20%)</option><option value="other">Other rate…</option></select>
+        <input id="vatOther" type="number" min="0" max="100" step="0.1" placeholder="Rate %" style="display:none;margin-top:6px">
       </div>
       <div><label for="invDate">Invoice date</label><input id="invDate" type="date"></div>
       <div><label for="dueDate">Due date</label><input id="dueDate" type="date"></div>
     </div>
 
     <h2>Items</h2>
-    <div class="heads"><span>Description</span><span>Qty</span><span>Price £</span><span></span></div>
+    <div class="heads"><span>Description</span><span>Qty</span><span id="priceHead">Price (£)</span><span></span></div>
     <div id="rows"></div>
     <button class="btn ghost" type="button" id="add">+ Add item</button>
 
@@ -121,112 +67,24 @@ footer{max-width:1200px;margin:0 auto 30px;padding:0 20px;color:var(--mute);font
   <div class="paper" id="paper" aria-label="Invoice preview"></div>
 </div>
 
+<div class="guide"><div class="box">
+<h2>What to put on a UK invoice</h2>
+<p>There is no single required template for most invoices, but clear details get you paid faster. If you are VAT registered, HMRC also expects certain details on a VAT invoice.</p>
+<ul>
+<li>A unique invoice number, in a simple running sequence</li>
+<li>Your name or business name, address and contact details</li>
+<li>Your client's name and address</li>
+<li>The invoice date, and the date or period the work was done</li>
+<li>A clear description of each item, with quantity and price</li>
+<li>If VAT registered: your VAT number, the VAT rate and the VAT amount</li>
+<li>The total due, the due date and how to pay you</li>
+</ul>
+<p>Always check current requirements on <a href="https://www.gov.uk">gov.uk</a> or with your accountant.</p>
+</div></div>
+
 <footer>© InvoiceBay. InvoiceBay is a simple tool and not tax or accounting advice. Check VAT rules with HMRC or your accountant.<br><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Use</a> · <a href="mailto:drakbar.uob@gmail.com">Contact</a></footer>
 
-<script>
-const $=id=>document.getElementById(id);
-const gbp=n=>new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(n||0);
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const nl=s=>esc(s).replace(/\n/g,'<br>');
-const fmtD=v=>v?new Date(v+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}):'';
-const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10);
-
-const saved=['fromName','fromAddr','fromContact','vatNo','notes'];
-const fields=[...saved,'toName','toAddr','invNo','invDate','dueDate','vatRate'];
-let items=[{d:'',q:1,p:0}];
-let logo='';
-
-// load saved business details (storage may be unavailable)
-try{
-  const s=JSON.parse(localStorage.getItem('invoicebay')||'{}');
-  saved.forEach(k=>{if(s[k])$(k).value=s[k]});
-  logo=s.logo||'';
-}catch(e){}
-
-const today=new Date(),due=new Date();due.setDate(due.getDate()+14);
-$('invDate').value=iso(today);
-$('dueDate').value=iso(due);
-
-function persist(){
-  try{
-    const o={logo};saved.forEach(k=>o[k]=$(k).value);
-    localStorage.setItem('invoicebay',JSON.stringify(o));
-  }catch(e){}
-}
-
-function rows(){
-  $('rows').innerHTML=items.map((it,i)=>
-    `<div class="row">
-      <input data-i="${i}" data-k="d" placeholder="e.g. Labour, 3 hours" value="${esc(it.d)}">
-      <input data-i="${i}" data-k="q" type="number" min="0" step="any" value="${it.q}">
-      <input data-i="${i}" data-k="p" type="number" min="0" step="0.01" value="${it.p}">
-      <button type="button" data-del="${i}" aria-label="Remove item">×</button>
-    </div>`).join('');
-}
-
-function render(){
-  const rate=parseFloat($('vatRate').value)||0;
-  const sub=items.reduce((a,it)=>a+it.q*it.p,0);
-  const vat=sub*rate/100,total=sub+vat;
-  const body=items.filter(it=>it.d||it.p).map(it=>
-    `<tr><td>${esc(it.d)}</td><td class="r">${it.q}</td><td class="r">${gbp(it.p)}</td><td class="r">${gbp(it.q*it.p)}</td></tr>`).join('')
-    ||'<tr><td colspan="4" style="color:#9ca3af">Add your first item…</td></tr>';
-  $('paper').innerHTML=`
-    <div class="p-head">
-      <div>${logo?`<img src="${logo}" alt="Logo">`:`<b style="font-size:1.1rem">${esc($('fromName').value)}</b>`}</div>
-      <div class="meta"><h3>INVOICE</h3>
-        <div><b>${esc($('invNo').value)}</b></div>
-        <div>Date: ${fmtD($('invDate').value)}</div>
-        <div>Due: ${fmtD($('dueDate').value)}</div>
-      </div>
-    </div>
-    <div class="parties">
-      <div><h4>From</h4>${logo?`<b>${esc($('fromName').value)}</b><br>`:''}${nl($('fromAddr').value)}<br>${esc($('fromContact').value)}${$('vatNo').value?`<br>VAT No: ${esc($('vatNo').value)}`:''}</div>
-      <div><h4>Bill to</h4><b>${esc($('toName').value)}</b><br>${nl($('toAddr').value)}</div>
-    </div>
-    <table><thead><tr><th>Description</th><th class="r">Qty</th><th class="r">Price</th><th class="r">Amount</th></tr></thead><tbody>${body}</tbody></table>
-    <div class="totals">
-      <div><span>Subtotal</span><span>${gbp(sub)}</span></div>
-      ${rate?`<div><span>VAT (${rate}%)</span><span>${gbp(vat)}</span></div>`:''}
-      <div class="grand"><span>Total due</span><span>${gbp(total)}</span></div>
-    </div>
-    ${$('notes').value?`<div class="notes"><h4>Payment details &amp; notes</h4>${nl($('notes').value)}</div>`:''}`;
-}
-
-// events
-$('form').addEventListener('input',e=>{
-  const t=e.target;
-  if(t.dataset.k){
-    const it=items[+t.dataset.i];
-    it[t.dataset.k]=t.dataset.k==='d'?t.value:(parseFloat(t.value)||0);
-  }
-  if(saved.includes(t.id))persist();
-  render();
-});
-$('rows').addEventListener('click',e=>{
-  const i=e.target.dataset.del;
-  if(i===undefined)return;
-  items.splice(+i,1);
-  if(!items.length)items.push({d:'',q:1,p:0});
-  rows();render();
-});
-$('add').onclick=()=>{items.push({d:'',q:1,p:0});rows();render()};
-$('logo').onchange=e=>{
-  const f=e.target.files[0];
-  if(!f)return;
-  if(f.size>500000){alert('Please choose a logo under 500 KB.');e.target.value='';return}
-  const r=new FileReader();
-  r.onload=()=>{logo=r.result;persist();render()};
-  r.readAsDataURL(f);
-};
-$('dl').onclick=()=>window.print();
-
-// nicer PDF filename
-let oldTitle=document.title;
-window.onbeforeprint=()=>{oldTitle=document.title;document.title='Invoice-'+($('invNo').value||'draft')};
-window.onafterprint=()=>{document.title=oldTitle};
-
-rows();render();
-</script>
+<script>window.PRESET={};</script>
+<script src="/app.js"></script>
 </body>
 </html>
