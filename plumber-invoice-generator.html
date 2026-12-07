@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Plumber Invoice Generator (UK) – InvoiceBay</title>
+<meta name="description" content="Create a professional plumber invoice in minutes. Free UK invoice generator with call-out fee, labour, parts, VAT and PDF download.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="top">
+  <div class="logo">Invoice<span>Bay</span></div>
+  <small>Free · No sign-up · Your details never leave your browser</small>
+</div>
+
+<div class="hero">
+  <h1>Free Invoice Generator for Plumbers</h1>
+  <p>Create a professional plumbing invoice with call-out fee, labour, parts and VAT, then download it as a PDF.</p>
+</div>
+
+<div class="wrap">
+  <form class="form" id="form" onsubmit="return false">
+    <h2>Your business</h2>
+    <label for="fromName">Business or your name</label>
+    <input id="fromName" autocomplete="organization">
+    <label for="fromAddr">Address</label>
+    <textarea id="fromAddr" autocomplete="street-address"></textarea>
+    <label for="fromContact">Email / phone</label>
+    <input id="fromContact">
+    <div class="two">
+      <div><label for="vatNo">VAT / tax number (optional)</label><input id="vatNo"></div>
+      <div><label for="logo">Logo (optional)</label><input id="logo" type="file" accept="image/*"></div>
+    </div>
+
+    <h2>Client</h2>
+    <label for="toName">Client name</label>
+    <input id="toName">
+    <label for="toAddr">Client address</label>
+    <textarea id="toAddr"></textarea>
+
+    <h2>Invoice details</h2>
+    <label for="currency">Currency</label>
+    <select id="currency"><option value="GBP">£ British pound (GBP)</option><option value="EUR">€ Euro (EUR)</option><option value="USD">$ US dollar (USD)</option></select>
+    <div class="two">
+      <div><label for="invNo">Invoice number</label><input id="invNo" value="INV-001"></div>
+      <div><label for="vatRate">Tax / VAT rate</label>
+        <select id="vatRate"><option value="0">No tax (0%)</option><option value="5">Reduced rate (5%)</option><option value="20">Standard rate (20%)</option><option value="other">Other rate…</option></select>
+        <input id="vatOther" type="number" min="0" max="100" step="0.1" placeholder="Rate %" style="display:none;margin-top:6px">
+      </div>
+      <div><label for="invDate">Invoice date</label><input id="invDate" type="date"></div>
+      <div><label for="dueDate">Due date</label><input id="dueDate" type="date"></div>
+    </div>
+
+    <h2>Items</h2>
+    <div class="heads"><span>Description</span><span>Qty</span><span id="priceHead">Price (£)</span><span></span></div>
+    <div id="rows"></div>
+    <button class="btn ghost" type="button" id="add">+ Add item</button>
+
+    <h2>Payment details &amp; notes</h2>
+    <textarea id="notes" placeholder="Bank name, sort code, account number, payment terms…"></textarea>
+
+    <button class="btn main" type="button" id="dl">Download PDF</button>
+    <p class="hint">In the print window, choose <b>Save as PDF</b> as the destination and switch off “Headers and footers”. Your business details are remembered on this device only.</p>
+  </form>
+
+  <div class="paper" id="paper" aria-label="Invoice preview"></div>
+</div>
+
+<div class="guide"><div class="box">
+<h2>Plumber invoices: what to include</h2>
+<ul>
+<li><b>A separate call-out fee line</b>, so customers can see what is a fixed charge and what is hourly labour</li>
+<li><b>Out-of-hours or emergency rates</b> shown clearly, with the time of the visit</li>
+<li><b>Parts listed individually</b> where the cost is significant, such as a new boiler part, a tap or a valve</li>
+<li><b>The job address and a short description</b>, for example "Replace leaking radiator valve, upstairs bathroom"</li>
+<li><b>Payment terms and bank details</b> on every invoice</li>
+</ul>
+<p>If you carry out gas work, some engineers also include their Gas Safe registration number on their paperwork. Any gas safety record you issue is a separate document from the invoice.</p>
+<h3>Quoting first?</h3>
+<p>If you gave a quote, keep your invoice in line with it and explain any extra work on its own line. That avoids arguments when the customer compares the two.</p>
+<h3>Late payments</h3>
+<p>If a business customer pays late, UK law lets you claim statutory interest and fixed compensation on late commercial debts. Stating your payment terms on every invoice makes this easier. See the guidance on gov.uk under "late commercial payments".</p>
+</div></div>
+
+<footer>© InvoiceBay. InvoiceBay is a simple tool and not tax or accounting advice. Check VAT rules with HMRC or your accountant.<br><a href="/electrician-invoice-generator.html">Electricians</a> · <a href="/plumber-invoice-generator.html">Plumbers</a> · <a href="/freelancer-invoice-generator.html">Freelancers</a><br><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Use</a> · <a href="mailto:drakbar.uob@gmail.com">Contact</a></footer>
+
+<script>window.PRESET={"items": [{"d": "Call-out fee", "q": 1, "p": 0}, {"d": "Labour (hours)", "q": 1, "p": 0}, {"d": "Parts and materials", "q": 1, "p": 0}], "notes": "Payment due within 14 days. Bank transfer to: Account name / Sort code / Account number"};</script>
+<script src="/app.js"></script>
+</body>
+</html>
